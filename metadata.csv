@@ -1,0 +1,9 @@
+﻿Sample_ID,Assembly_accession,Organism,Strain_or_isolate,BioSample,BioProject,Collection_source,Collection_date_location,Assembly_level,Download_date,Notes
+EC01,GCF_000005845.2,Escherichia coli str. K-12 substr. MG1655,K-12 substr. MG1655,SAMN02604091,PRJNA225,not reported,not reported,Complete,03-12-2026,Reference lab strain; BioSample page lists no source/date
+EC02,GCF_000008865.2,Escherichia coli O157:H7 str. Sakai,Sakai substr. RIMD 0509952,SAMN01911278,PRJNA226,"	Human intestinal microflora (host: Homo sapiens, human feces)","1996; Japan: Sakai City, Osaka prefecture",Complete,03-12-2026,EHEC/STEC; 1996 Sakai outbreak (per BioSample description)
+EC03,GCF_000013265.1,Escherichia coli UTI89,UTI89,SAMN00000110,"	PRJNA16259",not reported,not reported,Complete,03-12-2026,
+EC04,GCF_000210475.1,Escherichia coli ETEC H10407,H10407,SAMEA2272237,PRJEA42749,not reported,not reported,Complete,03-12-2026,Table shows strain as ETEC H10407
+EC05,GCF_000010385.1,Escherichia coli SE11,SE11,SAMD00061087,PRJNA18057,not reported,not reported,Complete,03-12-2026,
+EC06,GCF_000019645.1,Escherichia coli SMS-3-5,SMS-3-5,SAMN02604066,PRJNA19469,not reported,not reported,Complete,03-12-2026,
+EC07,GCF_002853715.1,Escherichia coli,14EC020,SAMN07807401,PRJNA414689,clinical patient,2014; China,Complete,03-12-2026,Sample type: single cell (per BioSample)
+EC08,GCF_003018455.1,Escherichia coli,97-3250,SAMN08638904,PRJNA218110,stool (host: Homo sapiens),1997-08; USA,Complete,03-12-2026,Serotype O26:H11 (per BioSample)
